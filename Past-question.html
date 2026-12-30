@@ -1,72 +1,99 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Past Question</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Questions | MGR</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="Past-question.css">
 </head>
+
 <body>
+
+    <!-- Navigation -->
    <nav>
-    <div class="logo">
-        <img src="Images/Image 2.jpeg" alt="MGR LOGO">
+        <div class="logo">
+            <img src="Images/Image 2.jpeg" alt="MGR LOGO">
 
-        <div class="logo-text">
-            <strong>MGR</strong>
-            <span>MARATHON GROUP READING</span>
+            <div class="logo-text">
+                <strong>MGR</strong>
+                <span>MARATHON GROUP READING</span>
+            </div>
         </div>
-    </div>
 
-    <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="Past-question.html" style="background-color: blue;">Past Question</a>
-      <!--<a href="Reference.html">Reference</a>-->  
-         <a href="memories.html">Memories</a>
-    </div>
-
-    <details class="mobile-menu">
-        <summary>☰</summary>
-
-        <div class="mobile-links">
-            <a href="index.html">Home</a>
+        <div class="nav-links">
+            <a href="index.html" >Home</a>
             <a href="about.html">About</a>
-            <a href="Past-question.html" style="background-color: blue;">Past Question</a>
-           <!-- <a href="Reference.html">Reference</a>-->
-             <a href="memories.html" >Memories</a>
+            <a href="Past-question.html" class="active">Past Question</a>
+            <a href="memories.html">Memories</a>
         </div>
-    </details>
-</nav>
-<section>
-<div class="past">
-    <div class="hat">🎓</div>
-    <h1> Past Questions</h1>
-<p class="past-intro">Select your level past examination questions.</p>
-</div>
-</section>
-<div class="Level">
-<a href="100-LEVEL.html" class="level-card">
-    <h2>100 LEVEL</h2>
-    <p>View 100 Level past questions</p> 
-</a>
-<a href="200-LEVEL.html" class="level-card">
-    <h2>200 LEVEL</h2>
-    <p>View 200 Level past questions</p>
 
-    </a>
-<a href="300-LEVEL.html" class="level-card">
-    <h2>300 LEVEL </h2>
-    <p>View 300 Level past questions</p>
+        <details class="mobile-menu">
+            <summary aria-label="Open navigation menu">☰</summary>
 
-</a>
-<a href="400-LEVEL.html" class="level-card">
-    <h2>400 LEVEL </h2>
-<p>View 400 Level past questions</p>
-</a>
-</div>
-<!-- 
-<footer style="text-align: center;"> 2024 MGR(MARATHON GROUP READING). All Right Reserved <Section style="float: right;">Learn-Grow-Succeed</Section>
-</footer>-->
+            <div class="mobile-links">
+                <a href="index.html" >Home</a>
+                <a href="about.html">About</a>
+                <a href="Past-question.html" class="active">Past Question</a>
+                <a href="memories.html">Memories</a>
+            </div>
+        </details>
+    </nav>
+
+    <main class="past-question-page">
+
+        <!-- Heading -->
+        <section class="past">
+            <div class="hat">🎓</div>
+            <h1>Past Questions</h1>
+            <p class="past-intro">
+                Prepare for your examinations with previous questions.
+                Select your academic level to get started.
+            </p>
+        </section>
+
+        <!-- Level selection -->
+        <section class="level-section">
+            <h2 class="section-heading">Choose Your Level</h2>
+            <p class="section-intro">
+                Select your current level to access available past questions.
+            </p>
+
+            <div class="Level">
+
+                <a href="100-LEVEL.html" class="level-card">
+                    <div class="level-icon">📘</div>
+                    <h2>100 LEVEL</h2>
+                    <p>Access first and second semester questions.</p>
+                    <span>View Questions →</span>
+                </a>
+
+                <a href="200-LEVEL.html" class="level-card">
+                    <div class="level-icon">📗</div>
+                    <h2>200 LEVEL</h2>
+                    <p>Access first and second semester questions.</p>
+                    <span>View Questions →</span>
+                </a>
+
+                <a href="300-LEVEL.html" class="level-card">
+                    <div class="level-icon">📙</div>
+                    <h2>300 LEVEL</h2>
+                    <p>Access first and second semester questions.</p>
+                    <span>View Questions →</span>
+                </a>
+
+                <a href="400-LEVEL.html" class="level-card">
+                    <div class="level-icon">📕</div>
+                    <h2>400 LEVEL</h2>
+                    <p>Access first and second semester questions.</p>
+                    <span>View Questions →</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
 </body>
 </html>

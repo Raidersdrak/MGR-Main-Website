@@ -1,71 +1,196 @@
-body {
-   
+/* =====================================
+   PAST QUESTION PAGE
+===================================== */
+
+.past-question-page {
+    padding-bottom: 50px;
 }
 
-.Level {
-    font-size: 50px;
-    text-align: center;
-    margin-top: 1%;
-   
-}
-.Level a {
-    
-   
-}
-
+/* Main heading */
 .past {
     text-align: center;
-    padding: 60px 5%;
+    padding: 65px 20px 45px;
+    background: linear-gradient(135deg, #eef5fc, #ffffff);
 }
-.hat{
-    font-size: 50px;
-    
+
+.past .hat {
+    font-size: 48px;
+    margin-bottom: 10px;
 }
+
 .past h1 {
-    font-size: 60px;
     color: #073b75;
-    margin-bottom: 5px;
+    font-size: 52px;
+    margin: 0 0 15px;
 }
-.past-intro {
+
+.past .past-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #657386;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* Level section */
+.level-section {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    padding: 0 5%;
+    text-align: center;
+}
+
+.section-heading {
+    color: #073b75;
     font-size: 30px;
-    color: #555;
+    margin: 0 0 10px;
+}
+
+.section-intro {
+    color: #657386;
+    font-size: 17px;
+    margin: 0 0 30px;
+}
+
+/* Level cards */
+.Level {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
     margin-bottom: 40px;
 }
 
-.Level {
-    display: flex;
-    justify-content: center;
-   gap: 25px;
-   flex-wrap: wrap;
-   margin-bottom: 30px;
-
-}
 .level-card {
-    width: 220px;
-    min-height: 160px;
-    background-color: white;
-    border: 1px solid #d9e2ee;
-    border-radius: 15px;
-    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 230px;
+    padding: 25px 18px;
     box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
     text-decoration: none;
-    box-shadow: 0 4px 12px;
-    rgba(0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+
+.level-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.12);
+}
+
+.level-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
 .level-card h2 {
     color: #073b75;
-    font-size: 25px;
+    font-size: 22px;
+    margin: 0 0 12px;
 }
+
 .level-card p {
-    color: #555;
-    font-size: 16px;
-}
-.level-card:hover {
-    transform: translateY(-5px);
-}
-
-.mth-202 img {
-    height: 350px;
-    width: 350px;
+    color: #657386;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0 0 18px;
 }
 
+.level-card span {
+    display: inline-block;
+    color: #073b75;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 9px 16px;
+    background: #eef3fa;
+    border-radius: 20px;
+    transition: all 0.25s ease;
+}
+
+.level-card:hover span {
+    background: #073b75;
+    color: #ffffff;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+@media (max-width: 900px) {
+    .Level {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .past h1 {
+        font-size: 44px;
+    }
+
+    .level-card {
+        min-height: 215px;
+    }
+}
+
+/* =====================================
+   PHONE
+===================================== */
+@media (max-width: 600px) {
+    .past {
+        padding: 45px 18px 35px;
+    }
+
+    .past .hat {
+        font-size: 40px;
+    }
+
+    .past h1 {
+        font-size: 34px;
+    }
+
+    .past .past-intro {
+        font-size: 16px;
+    }
+
+    .level-section {
+        margin-top: 32px;
+        padding: 0 15px;
+    }
+
+    .section-heading {
+        font-size: 25px;
+    }
+
+    .section-intro {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .Level {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .level-card {
+        min-height: 190px;
+        padding: 22px 15px;
+    }
+
+    .level-card h2 {
+        font-size: 21px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+    .past h1 {
+        font-size: 30px;
+    }
+
+    .level-card {
+        min-height: 175px;
+    }
+}

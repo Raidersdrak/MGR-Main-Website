@@ -1,74 +1,152 @@
- body {
-    background-color: #ddd;
- }
- 
- .all-video {
- display: flex;
- flex-direction: row;
- flex-wrap: wrap;
- justify-content: center;
- vertical-align: top;
- align-items: center;
- 
- }
- 
- .video-1 {
-    height: 350px;
-    width: 350px;
-    padding: 20px;
-    
- }
+/* =====================================
+   MGR MEMORIES PAGE
+===================================== */
 
- .video-2 {
-    height: 350px;
-    width: 350px;
-    padding: 20px
-    
-    
- }
+.memories-page {
+    padding-bottom: 55px;
+    background: #f5f8fc;
+}
 
- .video-3 {
-    height: 350px;
-    width: 350px;
-    padding: 20px;
- }
-
- .video-4 {
-    height: 350px;
-    width: 350px;
-    padding: 20px;
- }
-
- .video-5 {
-    height: 350px;
-    width: 350px;
-    padding: 20px;
- }
-
- .video-6 {
-     height: 350px;
-    width: 350px;
-    padding: 20px;
- }
-
- .video-7 {
-      height: 350px;
-    width: 350px;
-    padding: 20px;
- }
-
- .video-8 {
-      height: 350px;
-    width: 350px;
-    padding: 20px;
- }
- 
- h1 {
+/* Page heading */
+.memories-heading {
     text-align: center;
-    color: blue;
+    padding: 55px 20px 45px;
+    background: aliceblue;
+}
+
+.memories-icon {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.memories-heading h1 {
+    color: darkblue;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 25px;
- }
- 
- 
- 
+    font-size: 34px;
+    margin: 0 0 15px;
+}
+
+.memories-heading p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgb(17, 17, 165);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Video gallery */
+.memories-gallery {
+    max-width: 1250px;
+    margin: 45px auto 0;
+    padding: 0 25px;
+}
+
+.all-video {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+/* Individual video cards */
+.video-card {
+    min-width: 0;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Video display */
+.video-card video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000000;
+    border-radius: 8px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+    .all-video {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .memories-heading h1 {
+        font-size: 30px;
+    }
+
+    .memories-gallery {
+        padding: 0 20px;
+    }
+}
+
+/* =====================================
+   PHONE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+    .memories-heading {
+        padding: 40px 18px 35px;
+    }
+
+    .memories-icon {
+        font-size: 35px;
+    }
+
+    .memories-heading h1 {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .memories-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .memories-gallery {
+        margin-top: 25px;
+        padding: 0 13px;
+    }
+
+    .all-video {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .video-card {
+        padding: 8px;
+        border-radius: 11px;
+    }
+
+    .video-card video {
+        border-radius: 6px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+    .memories-heading h1 {
+        font-size: 21px;
+    }
+
+    .memories-gallery {
+        padding: 0 10px;
+    }
+}

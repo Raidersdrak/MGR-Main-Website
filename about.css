@@ -1,162 +1,337 @@
-body {
-   
-}
-.About-mgr {
-color: white;
-padding-top: 55px;
-padding-left: 65px;
-padding-bottom: 65px;
-margin: -8px;
+/* ==============================
+   ABOUT PAGE INTRODUCTION
+================================= */
 
-background-image:
+.about-page {
+    width: 100%;
+}
+
+.About-mgr {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+
+    padding: 55px 7%;
+
+    color: white;
+
+    background-image:
         linear-gradient(
             to right,
             rgba(4, 42, 82, 1) 0%,
             rgba(4, 42, 82, 0.95) 30%,
-            rgba(4, 42, 82, 0.5) 55%,
-            rgba(4, 42, 82, 0) 100%
+            rgba(4, 42, 82, 0.55) 58%,
+            rgba(4, 42, 82, 0.05) 100%
         ),
-        url(Images/2nd.png);
-       background-size: cover;
-       background-position: center right;
-       background-repeat: no-repeat;
+        url("Images/2nd.png");
 
-
-
-
-
-
-;
-
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
 }
 
-.About-mgr H1 {
-   margin-top: 0;
-    margin-bottom: 0;
-    font-size: 45px;
+.about-hero-content {
+    width: 100%;
+    max-width: 550px;
+}
+
+.About-mgr h1 {
+    font-size: clamp(30px, 4vw, 45px);
+    margin: 0;
 }
 
 .About-mgr p {
-margin-top: 0;
-margin-bottom: 0;
-font-size: 20px;
-font-style: italic;
+    max-width: 100%;
+    font-size: clamp(15px, 2vw, 20px);
+    font-style: italic;
+    line-height: 1.6;
+    margin: 5px 0 0;
 }
 
 .about-line {
-    width: 7%;
-    margin-left: 0;
-   border: none;
+    width: 65px;
+    max-width: 20%;
+    margin: 12px 0;
+    border: none;
     height: 3px;
     background-color: lightblue;
 }
 
 
+/* ==============================
+   ABOUT MGR CONTENT
+================================= */
+
 .About-mgr-2 {
+    box-sizing: border-box;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+
     background-color: rgb(241, 247, 253);
-    margin: 18px;
+    margin: 25px 3%;
+    padding: 25px 4%;
+
     border-radius: 10px;
 }
+
 .About-2 {
-    margin-left: 65px;
+    min-width: 0;
 }
 
 .About-2 h2 {
     color: #050570;
-    font-size: 30px;
-    margin-bottom: 0;
+    font-size: clamp(24px, 3vw, 30px);
+    margin: 0;
 }
 
 .About-2 p {
-    font-size: 18px;
-    color: #19197ce5;
+    color: #19197c;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.About-2 .span-1 {
+    margin-bottom: 15px;
+}
+
+.About-2 .span {
+    margin-top: 0;
+}
+
+.about-image-container {
+    width: 100%;
+    min-width: 0;
 }
 
 .About-mgr-2-image {
-    width: 500px;
-    height: 230px;
-    padding-top: 30px;
-    border-radius: 7px;
-   
-}
-.span-1 {
-    margin-bottom: 7px;
-}
-.span {
-    margin-top: 0;
-  
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
 }
 
+
+/* ==============================
+   MGR MANAGEMENT
+================================= */
+
 .mgr-executives {
+    box-sizing: border-box;
     background-color: rgb(241, 247, 253);
-    padding-left: 65px;
-    margin: 18px;
+
+    margin: 25px 3%;
+    padding: 22px 5%;
+
     border-radius: 10px;
- 
 }
 
 .mgr-executives h3 {
     color: #050570;
     font-size: 23px;
-    padding-top: 15px;
-    margin-top: 3px;
-    margin-bottom: 0;
-}
-
-.mgr-executives ul {
-    color: #19197ce5;
-    font-size: 18px;
+    margin: 0;
 }
 
 .about-line-1 {
-    width: 4%;
-    margin-left: 0;
-   border: none;
+    width: 55px;
+    margin: 12px 0;
+    border: none;
     height: 3px;
     background-color: lightblue;
 }
 
-    @media (max-width:900px) {
-        .About-mgr {
-          padding-left: 0;
-          padding-left: 39px;
-         
-        }
+.mgr-executives ul {
+    color: #19197c;
+    font-size: 17px;
+    line-height: 1.9;
 
-        .About-mgr p {
-          width: 350px;
-        }
-
-        .About-mgr-2 {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .About-2 {
-           margin-left: 0;
-           margin-left: 30px;
-           margin-right: 18px;
-        }
-
-        .About-2 p {
-            font-size: 18px;
-            line-height: 1.4;
-        }
-            .About-2 br {
-                display: none;
-            }
-
-            .About-mgr-2-image {
-                width: 90%;
-                height: auto;
-                padding-left: 30px;
-                padding-bottom: 15px
-            }
+    padding-left: 22px;
+    margin: 10px 0 0;
+}
 
 
+/* ==============================
+   ACTIVE NAVIGATION LINK
+================================= */
+
+.nav-links .active-page,
+.mobile-links .active-page {
+    background-color: blue;
+    color: white;
+}
 
 
+/* ==============================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    .About-mgr {
+        min-height: 230px;
+        padding: 45px 5%;
+        background-position: right center;
+
+        background-image:
+            linear-gradient(
+                to right,
+                rgba(4, 42, 82, 1) 0%,
+                rgba(4, 42, 82, 0.93) 32%,
+                rgba(4, 42, 82, 0.55) 65%,
+                rgba(4, 42, 82, 0.05) 100%
+            ),
+            url("Images/2nd.png");
     }
 
+    .About-mgr-2 {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .About-2 p {
+        font-size: 16px;
+    }
+
+    .About-mgr-2-image {
+        height: 240px;
+    }
+
+}
+
+
+/* ==============================
+   PHONE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .About-mgr {
+        min-height: 210px;
+        padding: 35px 22px;
+
+        /* Keep the picture visible on the right
+           and fade it into blue towards the left. */
+
+        background-image:
+            linear-gradient(
+                to right,
+                rgba(4, 42, 82, 1) 0%,
+                rgba(4, 42, 82, 0.95) 28%,
+                rgba(4, 42, 82, 0.65) 58%,
+                rgba(4, 42, 82, 0.08) 100%
+            ),
+            url("Images/2nd.png");
+
+        background-size: cover;
+        background-position: right center;
+        background-repeat: no-repeat;
+    }
+
+    .About-mgr h1 {
+        font-size: 29px;
+    }
+
+    .About-mgr p {
+        max-width: 270px;
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .About-mgr-2 {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 15px;
+        margin: 16px 12px;
+        padding: 18px;
+    }
+
+    .About-2 {
+        margin: 0;
+    }
+
+    .About-2 h2 {
+        font-size: 24px;
+    }
+
+    .About-2 p {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .About-mgr-2-image {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        padding: 0;
+    }
+
+    .mgr-executives {
+        margin: 16px 12px;
+        padding: 20px;
+    }
+
+    .mgr-executives h3 {
+        font-size: 20px;
+    }
+
+    .mgr-executives ul {
+        font-size: 15px;
+        line-height: 1.8;
+        padding-left: 20px;
+    }
+
+}
+
+
+/* ==============================
+   SMALL PHONES
+================================= */
+
+@media (max-width: 380px) {
+
+    .About-mgr {
+        min-height: 190px;
+        padding: 28px 16px;
+    }
+
+    .About-mgr h1 {
+        font-size: 25px;
+    }
+
+    .About-mgr p {
+        font-size: 14px;
+        max-width: 230px;
+    }
+
+    .About-mgr-2 {
+        margin: 12px 9px;
+        padding: 14px;
+    }
+
+    .About-2 p {
+        font-size: 14px;
+    }
+
+    .About-mgr-2-image {
+        height: 190px;
+    }
+
+    .mgr-executives {
+        margin: 12px 9px;
+        padding: 16px;
+    }
+
+    .mgr-executives ul {
+        font-size: 14px;
+    }
+
+}
