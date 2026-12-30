@@ -1,11 +1,19 @@
 body {
-background-color: white;
+background-color: rgba(255, 222, 173, 0.066);
+padding-top: 50px;
+
 }
 nav {
     background-color: #073b75;
-    padding: 10px 5%;
+  
     display: flex;
     align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+     
+     justify-content: space-between;
 }
 nav a {
     color: white;
@@ -13,6 +21,7 @@ nav a {
     font-size: 20px;
     margin-right: 20px;
     padding: 10px;
+   
 }
 /* This enable it to shrink when you press it */
 nav a:active {
@@ -21,26 +30,31 @@ nav a:active {
 
 nav a:hover {
     background-color: #082f5c;
-    padding: 5px;
+    
 }
 .nav-links {
    display: flex;
-   flex-wrap: wrap;
-    gap: 20px;
-    margin-left: auto;
-   margin-right: auto;
-   
-
-
+   align-items: center;
+    gap: 10px;
+    margin-left: 25px;
+    flex-wrap: wrap;
+    transition: 0.3s;
 }
+
+
+
+
 .logo {
     display: flex;
     align-items: center;
+    flex-shrink: 0;
 }
 .logo img {
     width: 60px;
     height: 60px;
-    border-radius: 50%;
+    border-radius: 19%;
+    padding: 6px;
+    margin-left: 30px;
 }
 .logo-text {
   display: flex;
@@ -63,6 +77,9 @@ nav a:hover {
     background-color: #082f5c;
     color: white;
     padding: 40px 5%;
+    margin-right: -10px;
+    margin-left: -10px;
+    
 
 background-image:
         linear-gradient(
@@ -73,8 +90,8 @@ background-image:
             rgba(4, 42, 82, 0) 100%
         ),
         url(Images/WhatsApp\ Image\ 2026-09-18\ at\ 1.18.31\ PM.jpeg);
-       background-size: 100% auto;
-       background-position: center;
+       background-size: cover;
+       background-position: center right;
        background-repeat: no-repeat;
        
 }
@@ -92,9 +109,7 @@ background-image:
     line-height: 1.0;
     max-width: 750px;
 }
-.hero {
 
-}
 .hero-button {
     display: inline-block;
     background-color: #1597FF;
@@ -125,9 +140,71 @@ background-image:
     color: #555;
     font-size: 14px;
 }
+
+.motivation {
+    margin: 75px 7%;
+    padding: 50px 45px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #09264a, #124b85);
+    color: var(--white);
+}
+
+.motivation-content {
+    max-width: 750px;
+}
+
+.motivation .section-tag {
+    color: gold;
+    font-size: 22px;
+}
+
+
+
+.motivation h2 {
+    color: white;
+    font-size: clamp(27px, 3.5vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.motivation h2 span {
+    color: #f4ca70;
+}
+
+.motivation-content > p:not(.section-tag) {
+    max-width: 620px;
+    color: #d5e1f1;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    background-color: #996b07;
+    transition: 0.3s;
+      
+}
+
+.motivation .btn-primary {
+    background-color: gold;
+    border-color: gold;
+    color: #09264a;
+}
+
+
+
+.motivation .btn-primary:hover {
+    background-color: white;
+    border-color: white;
+  transform: translateY(-40px);
+}
+
 .about-mgr {
     background-color: #f1f7fd;
     margin: 30px 5%;
+
     padding: 20px;
     border-radius: 12px;
 }
@@ -238,9 +315,32 @@ fieldset {
     display: none;
 }
 
+.top {
+    display: inline-block;
+   
+    font-size: 20px;
+    margin: 0;
+    font-weight: bold;
+}
 
-@media (max-width: 650px) {
+.top a {
+    text-decoration: none;
+}
 
+.top-button {
+    margin-bottom: 5px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+@media (max-width: 668px) {
+    body {
+        background-color: rgba(255, 222, 173, 0.112);
+    }
     
     nav {
         padding: 8px 3%;
@@ -249,6 +349,7 @@ fieldset {
     .logo img {
         width: 45px;
         height: 45px;
+        margin: 0;
     }
 
     .logo-text strong {
@@ -350,10 +451,10 @@ fieldset {
 }
 @media (max-width: 600px) {
     .mobile-menu {
-        display: block !important;
+        display: block;
     }
 
     .nav-links {
-        display: none !important;
+        display: none ;
     }
 }

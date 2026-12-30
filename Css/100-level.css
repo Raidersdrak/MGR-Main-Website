@@ -1,0 +1,91 @@
+.Back {
+   margin-top: 30px
+   
+}
+.Back a {
+    text-decoration: none;
+    font-size: 19px;
+    color: rgba(13, 13, 136, 0.886);
+}
+
+.level {
+    text-align: center;
+}
+
+.level h1 {
+    font-size: 55px;
+    margin-bottom: 0;
+    color: darkblue;
+}
+
+.level p {
+    margin-top: 0;
+    font-size: 30px;
+    color: rgb(106, 113, 121);
+}
+
+.semester {
+    text-align: center;
+    
+}
+
+.semester button {
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    border: none;
+}
+
+
+
+
+
+
+
+/* ===== Semester sections ===== */
+.semester {
+    max-width: 1200px;
+    margin: 0 auto 25px;
+    padding: 0 5%;
+}
+.semester summary {
+    cursor: pointer;
+    list-style: none;
+    background-color: #073b75;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.semester summary::-webkit-details-marker {
+    display: none;
+}
+.semester summary::after {
+    content: " ▾";
+}
+.semester[open] summary::after {
+    content: " ▴";
+}
+
+/* ===== Set buttons inside each course card ===== */
+.sets {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+.sets a {
+    padding: 6px 12px;
+    background-color: #eef3fa;
+    color: #073b75;
+    border-radius: 20px;
+    font-size: 14px;
+    text-decoration: none;
+}
+.sets a:hover {
+    background-color: #073b75;
+    color: white;
+}
